@@ -8,7 +8,7 @@ body {
     --text-color: black;
     --elements-color: white;
     color: var(--text-color);
-    margin: 0;
+    margin: 0; 
     background-color: var(--background-color);
     font-family: Nunito, sans-serif;
 
